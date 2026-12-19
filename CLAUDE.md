@@ -45,7 +45,7 @@
 | PDF export | **`chordpro` CLI** (server-side) | Setlist PDFs, rendered from a generated ChordPro doc + config (§D8). |
 | UI | **shadcn** (base-nova) + **Tailwind v4** + Tabler icons | Tokens in `src/frontend/index.css`. |
 | Lint/format | **Biome** | `biome.json` (tabs, double quotes). |
-| Deploy | **Railway** (RAILPACK) | `railway.json`. |
+| Deploy | **Railway** (RAILPACK) | `railway.json`. **Stopped since 2026-12-19**: no deployment, auto-deploy off; see README "Deployment" to bring it back. |
 
 **Three entry surfaces** (`src/backend/index.ts`): `/` → marketing landing (`src/landing`), `/app/*` → the
 React SPA (`src/frontend`), `/api/*` → Elysia. The SPA uses `/app` as router basepath.
